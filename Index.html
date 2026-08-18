@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>website fluxo</title>
+    <link rel="stylesheet" href="color.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anta&family=Bebas+Neue&family=Bitcount+Prop+Double:wght@100..900&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Boldonse&family=Orbitron:wght@400..900&family=Rubik+Mono+One&family=Saira+Stencil+One&display=swap" rel="stylesheet">
+</head>
+<style>
+  body{
+    background-color: #d5d5d5f9;
+    margin: 0px;
+    padding: 0px;
+    
+}
+
+.main{
+    height: 600px;
+    width: 100%;
+    background-color:#004957f9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#key{
+    font-family: "Bodoni Moda", serif;
+  
+  font-weigth: -1;
+  font-size: 90px;
+  select: none;
+}
+#botn{
+    width: 80px;
+    height: 40px;
+    color: #ffbd40;
+    border-radius: 8px;
+    box-shadow: 1px 1px 6px #00d5ff70;
+    position: absolute;
+}
+.othermain{
+    width: 100%;
+    height: 600px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.holor{
+    border: 2px solid #000000;
+    width: 190px;
+    height: 100px;
+    background: #909090;
+    border-radius: 10px;
+    box-shadow: 1px 1px 8px #fff180
+    , -1px -1px 8px #fff180;
+    position: relative; 
+    top: 140px;
+    
+   
+    
+}
+.give{
+    color: #ffc72b;
+    text-transform: capitalize;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.sect{
+    width: 100%;
+    height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    
+}
+#file{
+    display: none;
+}
+#butn{
+    width: 80px;
+    height: 40px;
+    color: #ffbd40;
+    border-radius: 8px;
+    box-shadow: 1px 1px 6px #00d5ff70;
+    position: absolute;
+}
+.le{
+    display: none;
+}
+#int{
+   width: 100%;
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    
+}
+
+.he{
+    
+}
+#ho{
+    width: 100%;
+    height: 500px;
+    background-color: #f4ffaa;
+    display: flex;
+    justify-content: space-evenly ;
+    align-items: center;
+    flex-direction: column;
+}
+
+.number{
+  color: #80eaff;
+  font-size: 5em;    
+}
+button{
+    width: 100px; 
+    height: 70px;
+   border: 2px solid #8098ff;
+   border-radius: 10px;
+   
+   
+}
+
+
+
+
+.father{
+    width: 100%;
+    height: 600px;
+    background-color: #ff6a6a;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.chotabata{
+    width: 270px;
+    height: 170px;
+    border: 2px solid #000000 ;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-around ;
+    align-items: center;
+    
+}
+.next{
+    font-size: 20px;
+    color: #00d5ff;
+    margin: 0px;
+    width: 30px;
+    
+}
+.back{
+    font-size: 20px;
+    color: #00d5ff;
+    margin: 0px;
+    width: 30px;
+}  
+</style>
+<body>
+    
+    
+   
+   <h1 id="car">select your car</h1>
+  <select>
+    <option selected disabled>choose car</option>
+   <option value="BMW🧠">BMW</option>
+   <option value="TATA😅">TATA</option>        <option value="volvagan⚡">volvagan</option>
+<option value="hundai🚀">hundai</option>
+  </select> 
+    
+
+   
+   
+   
+   
+  
+    
+    
+  <script>
+ let marks = [40,36,70,83,55,49];
+   marks.push(60);
+   let total = 0;
+   let heighest = 0;
+   let lowest = marks[1];
+for (let i = 0; marks.length > i; i++){
+    
+        total += marks[i];
+        
+        
+        if(marks[i] > heighest){
+            heighest = marks[i];
+        }
+   if(lowest  > marks[i]){
+       lowest = marks;
+   }
+        
+        
+        
+        
+}
+   console.log(marks,"add value");
+   console.log(lowest,"lowest value");
+   console.log(heighest,"heigest value");
+   console.log(total/marks.length,"average");
+   
+   
+   
+   
+     let todo = ["study","excercise","breakfast","sleep"];
+     todo.unshift("musterpation");
+     todo.pop();
+     
+     
+     
+     
+     console.log(todo);
+     
+     
+  let data = [30,509,880,245,356,832];
+  let odd = [];
+  let even = [];
+  let largenum = 0;
+  let smallnum = data[0];
+  let sum = 0;
+  let avg = 0;
+ for(let i = 1; data.length > i; i++){
+     if(data[i] % 2 === 0){
+         even.push(data[i]);
+     }
+     if(data[i]%2 !== 0){
+         odd.push(data[i]);
+     }
+     
+     if(data[i] > largenum){
+         largenum = data[i];
+     }
+     if(data[i] <= smallnum){
+     smallnum = data[i];
+     }
+     if(data[i] > 1){
+        sum += data[i];
+        
+      avg = sum/data.length;
+     }
+     
+     
+     
+ }
+ console.log(avg,'average')
+ console.log(sum,'sum of all num')
+ console.log(smallnum,'smllest num')
+ console.log(largenum,'largest num')
+ console.log(odd,'odd no.');
+ console.log(even,'even no.');
+     
+     
+
+  
+  
+  
+  let names = ["aman", "aryan", "rahul ","aditya"] ;
+  let maks = [50,60,30,60];
+  let sums = 0;
+  
+  
+  function addstudent(){
+       names.push("sahil");
+       maks.push(70);
+       
+   };
+   
+   addstudent();
+  
+  function showstudent() {
+  for(let i = 0; names.length > i; i++ ){
+     console.log(names[i] ,"-", maks[i]);
+  }    
+  };
+  
+  showstudent();
+  
+  
+  function totalmarks(){
+  
+  
+      for(let i = 0; maks.length > i; i++ ){
+       sums = sums + maks[i];
+       
+       
+      }
+      console.log(sums,"sums of all num");
+  };
+  
+  
+  totalmarks();
+  
+  function average() {
+     console.log(sums / maks.length);
+  };
+  
+  
+  
+  average();
+  
+  function highest() {
+    let hm = 0;
+      for(let i = 1; maks.length > i; i++ ){
+          if(maks[i] > hm){
+              hm = maks[i];
+          }
+      }
+      console.log(hm)
+  };
+  
+ highest();
+ 
+ 
+ 
+ function calculate(n , u){
+   console.log(n + u, "add");
+   console.log(n / u,"divide");
+   console.log(n * u,"multipl");
+   console.log(n - u," subtract");
+   
+ };
+ 
+ calculate(8 , 4);
+ 
+ 
+ 
+ 
+ 
+ let details = {
+     name: "aman kumar",
+     city: "bokaro",
+     religion: "hindu",
+     class: 10,
+     section: "A",
+    
+ }; 
+ 
+ 
+ details.gender = "boy";
+ delete details.section; 
+ details.class = 11; 
+  
+  for(let key in details){
+      console.log(key, details[key]);
+  };
+  
+  let account={
+      user: "aman" ,
+      balance: 1000,
+  }
+    
+    
+  account.balance = account.balance + 1000;
+  
+ 
+  console.log("deposite" ,1000, "on your account" , account.balance);
+  
+  account.balance = account.balance - 500;
+ 
+  console.log("withdraw" ,500, "on your account" , account.balance);
+  
+  
+  
+  account.type = "current";
+  
+  
+for(let bey in account){
+      console.log(bey,":", account[bey]);
+  };  
+  
+  
+  
+  
+  
+  
+  
+  let option = document.querySelector("select");    let txt =   document.querySelector("#car");
+
+
+      option.addEventListener("change", function (det) {
+         txt.textContent = `${det.target.value}  your car`;
+      });
+
+
+
+
+
+
+  </script>
+  
+  
+  
+   
+  <div class="main">
+     <h1 id="key">1</h1>
+ </div> 
+  
+    <script>
+    let keychange = document.querySelector("#key");
+    
+    
+  window.addEventListener("keydown",
+      function (dat) {
+          keychange.textContent = dat.key;
+      }); 
+     
+    
+    
+  </script> 
+  
+  
+  
+  
+  
+  <div class="othermain"> 
+   <button id="botn">click</button>
+  </div>
+  
+  
+  
+  
+  <div class="sect">
+   <input id="file" type="file">   
+   <button id="butn">click</button>
+  </div>
+  
+  
+  
+  
+ 
+  
+  <script>
+      let box = document.createElement ("div");
+      
+      box.classList.add("holor")
+      
+       let main =
+  document.querySelector(".othermain");
+      
+      main.append(box);
+     
+      let the = document.createElement("h1");  
+           
+    the.textContent = "hello";
+    the.classList.add("give")
+    box.append(the);
+    
+ let clicker = document.querySelector("#botn");
+ 
+ 
+ 
+ clicker.addEventListener("click",function () {
+   box.classList.toggle("le")
+  
+   
+ });
+ 
+ let filebotton = document.querySelector("#butn");
+ 
+ let input = document.querySelector(" input");
+ filebotton.addEventListener("click",function () {
+    input.click();
+ })   
+      
+      
+      
+ </script>
+ 
+ 
+ 
+  <div id="int">
+      
+    
+    <h2 class="he">character number: <span>7</span></h2>
+      
+    <br>  
+  <input id="hello" type="text" placeholder="number">
+ </div>
+  
+   
+   <script>
+       let span = document.querySelector("span");
+       
+       let how = document.querySelector("#hello");
+       
+       
+how.addEventListener("input",function (to) {
+   
+   
+   let count = 7 - to.data.length;
+   
+    if(count < 0) {
+       span.textContent=count;
+       span.style.color="red";
+    }else {
+     span.textContent=count;
+  span.style.color= "black";   
+    }
+   
+     
+    
+})
+   </script>
+   
+   
+   
+ <div id="ho">  
+   
+   <h1 class="number">0</h1>
+   
+  <div id="jo">
+      <button class="add">ADD</button>
+      <button class="minus">REMOVE</button>
+      <button class="reset">RESET</button>
+      </div>
+  </div> 
+  
+  
+  
+  <script>
+      let numb = document.querySelector(".number");
+      let add = document.querySelector(".add");
+      let remove = document.querySelector(".minus");
+      let reset = document.querySelector(".reset");
+      
+      let count = 1;
+     
+      
+add.addEventListener("click",function () {
+    count++;
+    numb.textContent = count;
+})
+remove.addEventListener("click",function() {
+    count--;
+    
+   numb.textContent = count;
+})
+
+reset.addEventListener("click",function(){
+  count = 0;
+    numb.textContent = count;
+});
+
+      
+  </script>
+   
+   
+   
+   
+   
+   <div class="father">
+       <button class="back">&#8810</button>
+           
+           
+           <img class="chotabata" src="/storage/emulated/0/Pictures/8829c0e55f0522cea7b589fec420db88.jpg" alt="hrllo">
+          
+           
+       
+           
+      <button class="next">&#8811</div>  
+       </button>
+   </div>
+   
+   
+    <script>
+        let image = document.querySelector("img");
+        
+    const urlsrc = ["/storage/emulated/0/Pictures/8829c0e55f0522cea7b589fec420db88.jpg",
+    
+    "/storage/emulated/0/Pictures/118050.jpg",
+    "/storage/emulated/0/Pictures/videoframe_0.webp",
+    "/storage/emulated/0/Pictures/1057695.jpg"];
+    
+    
+   let back = document.querySelector(".back");  
+   
+   
+   let next = document.querySelector(".next");   
+    let indx = 0; 
+    
+  
+
+
+     next.addEventListener("click", function () {    
+    indx++;   
+    if(indx <= urlsrc.length){
+        image.src = urlsrc[indx];
+    } 
+    if(indx > 4){
+        indx = 0;       
+    }
+  });
+  
+  
+   back.addEventListener("click",function () {
+  indx--;
+  
+  if(indx <= urlsrc.length){
+      image.src = urlsrc[indx];
+  }   
+  });
+  
+  
+  
+  
+  
+let hm = setInterval(function () {
+      console.log("hello");
+  }, 2000);
+  
+  
+  clearInterval(hm);
+    
+    </script>
+</body>
+</html>
